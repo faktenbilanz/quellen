@@ -45,7 +45,7 @@ Fehler gefunden? Schreib es in die Kommentare unter dem Video – Korrekturen st
 
 [15] China in Space: „Three-Body Computing Constellation“, Okt. 2026 (zweite Gruppe 8 Satelliten am 14.10.2026, Zhuque-2E, ausklappbare Radiatoren). <https://www.china-in-space.com/p/three-body-computing-constellation-316> [Presse]
 
-[16] TechCrunch: „Starcloud raises $250 million for orbital data centers as launch options dry up“ (URL enthält noch „200“), 21.08.2026 (Starcloud-2: zwei Satelliten à 8 kW, Rideshare 2027; Startkapazität als Engpass; Zitat Johnston zu 2029). <https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/> [Presse]
+[16] TechCrunch: „Starcloud raises $250 million for orbital data centers as launch options dry up“ (URL enthält noch „200“), 21.08.2026 (Starcloud-2: zwei Satelliten à 8 kW, Rideshare 2027; Startkapazität als Engpass; Zitat Johnston zu 2029). <https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/> [Presse] Ergänzend zum Starcloud-Antrag (bis zu 88.000 Satelliten, Akte SAT-LOA-20260202-00073, am 13.03.2026 zur Bearbeitung angenommen): FCC, Accepted for Filing, DOC-419509A1 <https://docs.fcc.gov/public/attachments/DOC-419509A1.pdf> [Primär]; Advanced Television, 17.03.2026 <https://www.advanced-television.com/2026/03/17/starcloud-wants-88000-satellites/> [Presse].
 
 [17] DatacenterDynamics: „Bezos-backed Blue Origin files for approval to put data centers in space“, März 2026 (Project Sunrise, bis 51.600 Satelliten, FCC-Antrag 19.03.2026). <https://www.datacenterdynamics.com/en/news/bezos-backed-blue-origin-files-for-approval-to-put-data-centers-in-space/> [Presse]
 
