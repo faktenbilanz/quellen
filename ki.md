@@ -7,7 +7,7 @@ permalink: /ki/
 
 # Quellen: Ist KI eine Blase?
 
-Alle Quellen zum Video **„Ist KI eine Blase? Wir haben nachgerechnet“** auf [@faktenbilanz](https://www.youtube.com/@faktenbilanz). Die Nummern entsprechen den Quellenangaben im Video. Stand: 31.10.2026; Nachtrag mit den Quellen [51]–[54]: Stand 05.11.2026.
+Alle Quellen zum Video **„Ist KI eine Blase? Wir haben nachgerechnet“** auf [@faktenbilanz](https://www.youtube.com/@faktenbilanz). Die Nummern entsprechen den Quellenangaben im Video. Stand: 31.10.2026; Nachtrag mit den Quellen [51]–[54]: Stand 05.11.2026; Nachtrag [55]–[61] zu den News-Shorts: Stand 23.11.2026.
 
 Kennzeichnung: **[Primär]** = Originalquelle (Behörde, Unternehmen, Studie), **[Presse]** = Qualitätszeitung oder Agentur, **[Sekundär]** = nur ergänzend.
 
@@ -117,6 +117,26 @@ Fehler gefunden? Schreib es in die Kommentare unter dem Video – Korrekturen st
 [53] CNBC, „Magnificent 7 loses $1 trillion. The most eye-popping stats from Thursday's tech stock plunge“, 05.11.2026: „investors worried that data-center developments could slow after the midterm election results“. [Presse] <https://www.cnbc.com/2026/11/05/stock-market-selloff-ai-fears.html>
 
 [54] Yahoo Finance, Live-Blog „Stock market today: Dow plunges 1,800 points, Nasdaq enters correction in AI trade meltdown“, 05.11.2026: „regulatory concerns weighed on AI data center build-out stocks“; als Hauptgrund nennt der Bericht Gewinnmitnahmen von Hedgefonds vor Jahresende. [Presse] <https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html>
+
+## Nachtrag 23.11.2026 (Huang wieder Nvidia-Chef – News-Shorts)
+
+Quellen zu den beiden News-Shorts vom 23.11.2026 („Nvidia: −28 %, dann +30 % – Huang ist zurück“ und „Nvidia-Chaos: Wer hat verdient – und ist es vorbei?“). Kursangaben vom 23.11. sind Werte im Handelsverlauf (Vormittag New Yorker Zeit), kein Schlusskurs. Der Rücktritt wird in den Quellen auf den 11. bzw. 12.11.2026 datiert. Für [41] und [42] siehe oben.
+
+[55] NVIDIA, Pressemitteilung „NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director“, 23.11.2026: Wiedereinsetzung „effective immediately“; die Untersuchung des Ausschusses „will proceed to conclusion“; Nvidia kooperiert weiter mit laufenden Untersuchungen von Behörden. [Primär] <https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director>
+
+[56] Yahoo Finance (247wallst), „Nvidia Stock Soars 27% Before the Bell After Its Board Reinstated Jensen Huang as CEO …“, 23.11.2026: Schlusskurs 11.11. 173,73 $, Freitag 20.11. 125,53 $ (−28 %), „worst week since October 2008“; vorbörslich +27 %. [Presse] <https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-soars-27-bell-141538654.html>
+
+[57] Yahoo Finance (MLive), „Nvidia stock soars on Jensen Huang's return. What Wall Street expects next“, 23.11.2026: kurz nach Handelsbeginn rund +26 %, laut CNBC anfangs rund +31 %. [Presse] <https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-soars-jensen-huang-145500460.html>
+
+[58] 24/7 Wall St, „Nvidia lost $901 billion last week. It won back all of it before the opening bell“, 23.11.2026: rund 901 Mrd. $ Börsenwertverlust letzte Woche, vorbörslich rund 913 Mrd. $ zurück (163,32 $, 9:20 Uhr ET); Rekordschluss 239,24 $ am 06.10.2026, Abstand rund 32 %. [Presse] <https://247wallst.com/investing/2026/11/23/nvidia-lost-901-billion-last-week-it-won-back-all-of-it-before-the-opening-bell/>
+
+[59] Reuters (ORTEX-Daten), „Nvidia bears face $12.2 billion hit on Huang's surprise return“, 23.11.2026: Leerverkäufer heute rund 12,2 Mrd. $ Buchverlust, seit 29.10. weiterhin rund 14 Mrd. $ im Plus. [Presse, Daten ORTEX] <https://www.globalbankingandfinance.com/nvidia-bears-face-12-2-billion-hit-huangs-surprise-return/>
+
+[60] Forbes-Schätzung, zitiert nach Decrypt, 23.11.2026: Huangs Vermögen an diesem Tag rund +37 Mrd. $ (≈ 3,5 % Anteil an Nvidia). [Presse, Schätzung] <https://decrypt.co/383815/jensen-huang-fortune-37-billion-nvidia-soars-short-sellers-rekt>
+
+[61] CNBC, „Nvidia stock closes down over 4% after CEO Jensen Huang announces resignation“, 12.11.2026. [Presse] <https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html>
+
+Fotos in den Shorts: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons (<https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008.jpg>, <https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_006.jpg>, <https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_036.jpg>); Ausschnitt, Zoom, Text überlagert.
 
 ---
 
